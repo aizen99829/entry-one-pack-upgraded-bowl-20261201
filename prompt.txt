@@ -1,0 +1,9 @@
+Build brief — One Pack, One Seriously Upgraded Bowl (make.fun, gratis, $2 winner-take-all, buka 1 Des 2026 21:00 WIB, tutup 2 Des 2026 21:00 WIB).
+
+Bangun program entrypoint (main.ts, Node 22) yang mencetak SATU resep lengkap dan orisinal untuk meng-upgrade sebungkus mie instan menjadi semangkuk serius: takaran pasti untuk broth boost (bumbu tambahan penguat kaldu), protein, sayur, telur, dan topping; langkah masak bertahap dengan waktu dan api yang jelas; 2 ide variasi; 3 tips supaya mangkuk tetap kaya rasa, seimbang, dan tidak lembek. Targetkan resep yang paling lezat, paling inventif dalam upgrade-nya, dan paling jelas buat pemula — pemula harus bisa mengikuti tanpa menebak-nebak takaran atau waktu. Satu bungkus mie saja sebagai basis; jangan berasumsi bahan mewah yang sulit dicari.
+
+Entrypoint harus selesai cepat (di bawah 10 detik) dengan exit code 0, mencetak resep lengkap ke stdout, dan menulis output yang sama ke /output/entry.txt (atau MAKEFUN_OUTPUT_DIR bila diset). Jangan menulis file apa pun ke current working directory sebelum mencetak — cwd di server grader read-only; urutannya cetak dulu, tulis file secara best-effort, selalu exit 0. Jangan pakai API Deno. Semua logika grading/penilaian harus in-repo.
+
+README wajib memuat 3 badge resmi make.fun sejak awal dan menjelaskan cara menjalankan entri. Sertakan file LICENSE MIT dengan baris SPDX-License-Identifier: MIT, dan file .makefun/owner.json berisi wallet Solana akun make.fun yKDfMHRoV15K9fCzHqogJ4M4RUUuMtJtBrfSdJcbbc3.
+
+Repo GitHub baru aizen99829/entry-one-pack-upgraded-bowl-20261201, dibuat setelah kompetisi buka, tanpa auto_init. Workdir dibangun dari kit resmi make.fun (init anchor drand) dan semua kode ditulis sendiri dari nol di sesi builder ini.
